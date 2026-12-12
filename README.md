@@ -1,17 +1,19 @@
-Dut Madol 👋
-Computer Science Student | Software Developer | Linux Enthusiast
+# **Dut Madol 👋**
+
+**Computer Science Student | Software Developer | Linux Enthusiast**
 
 Exploring the intersection of software engineering, Linux systems, cybersecurity and artificial intelligence.
 
-Technologies
-C
-C++
-Python
-Fedora
-RHEL
-Git
-MCP
+### 🛠️ Technologies
 
-Interests: Open source, systems programming, AI agents and cybersecurity.
+- C
+- C++
+- Python
+- Fedora
+- RHEL
+- Git
+- MCP
 
-Build consistently. Learn continuously. Share knowledge.
+**Interests:** Open source, systems programming, AI agents and cybersecurity.
+
+*Build consistently. Learn continuously. Share knowledge.*
