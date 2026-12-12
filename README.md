@@ -1,32 +1,39 @@
-# dut-codes
-Personal developer profile for dut-codes | Python • Linux • Cybersecurity
+# Hi, I'm Dut Madol👋
 
-# Hi 👋 I'm  Dut
+### Computer Science Student | Software Developer | Linux Enthusiast
 
-💻 Aspiring Software Developer  
-🐧 Linux user  
-🔐 Learning Cybersecurity  
+I'm a Computer Science student passionate about understanding how technology works, building useful software, and exploring the intersection of systems, cybersecurity, and artificial intelligence.
 
+I enjoy learning by building projects, experimenting with Linux, and documenting my programming journey.
 
----
+### 🛠️ Technologies & Tools
 
-## 🚀 Tech Stack
+- **Languages:** C, C++, Python
+- **Operating Systems:** Fedora Linux, Red Hat Enterprise Linux
+- **Development Tools:** VS Code, GCC, GDB, Git
+- **Interests:** Linux Systems, Cybersecurity, Artificial Intelligence, MCP
 
-- Python
-- Linux
-- Git & GitHub
-- HTML 
+### 📚 Currently Learning
 
----
+- Data Structures and Algorithms
+- C Programming and Memory Management
+- Python Development
+- Linux System Administration
+- Git and Open Source Development
+- AI Agents and Model Context Protocol (MCP)
 
-## 📂 Current Projects
+### 🚀 Projects
 
-- Python scripts
-- Linux practice
-- Cybersecurity labs
+- **C-Programming:** University coursework and practical C programming exercises.
+- **Python:** Learning Python through practical projects.
+- **Juba ITLabs:** Technology education and digital skills advocacy.
 
----
+### 🎯 My Philosophy
 
-## 📫 Connect With Me
+Build consistently. Learn continuously. Share knowledge.
 
-GitHub: https://github.com/dutcodes
+### 🤝 Let's Connect
+
+- GitHub: [https://github.com/dutcodes](https://github.com/dutcodes)
+
+*Always curious. Always building.*
